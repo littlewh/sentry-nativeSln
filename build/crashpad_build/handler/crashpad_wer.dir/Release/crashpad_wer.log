@@ -1,0 +1,6 @@
+﻿  Building Custom Rule D:/Dump/sentry-native/external/crashpad/handler/CMakeLists.txt
+  crashpad_wer.cc
+  crashpad_wer_main.cc
+  正在生成代码...
+    正在创建库 D:/sentry-native/build/crashpad_build/handler/Release/crashpad_wer.lib 和对象 D:/sentry-native/build/crashpad_build/handler/Release/crashpad_wer.exp
+  crashpad_wer.vcxproj -> D:\sentry-native\build\crashpad_build\handler\Release\crashpad_wer.dll

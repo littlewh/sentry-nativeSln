@@ -1,0 +1,2008 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:52 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:52 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/"
+    found: "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts"
+        - "C:\\Program Files\\dotnet\\"
+        - "D:\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "D:\\Git\\cmd"
+        - "D:\\TortoiseGit\\bin"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Users\\littl\\.dotnet\\tools"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:52 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.5.4+cb4e32d21
+      鐢熸垚鍚姩鏃堕棿涓?2026/4/27 19:05:30銆?
+      
+      鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\sentry-native\\build\\CMakeFiles\\4.3.2\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)銆?
+      PrepareForBuild:
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\鈥濄€?
+        宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\CompilerIdC.tlog\\鈥濄€?
+      InitializeBuildStatus:
+        姝ｅ湪鍒涘缓鈥淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+      ClCompile:
+        D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> D:\\sentry-native\\build\\CMakeFiles\\4.3.2\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        姝ｅ湪鍒犻櫎鏂囦欢鈥淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+      宸插畬鎴愮敓鎴愰」鐩€淒:\\sentry-native\\build\\CMakeFiles\\4.3.2\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+      
+      宸叉垚鍔熺敓鎴愩€?
+          0 涓鍛?
+          0 涓敊璇?
+      
+      宸茬敤鏃堕棿 00:00:00.50
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        D:/sentry-native/build/CMakeFiles/4.3.2/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:52 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/"
+      - "D:/Git/cmd/"
+      - "D:/TortoiseGit/bin/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Users/littl/.dotnet/tools/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.com"
+    found: "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts"
+        - "C:\\Program Files\\dotnet\\"
+        - "D:\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "D:\\Git\\cmd"
+        - "D:\\TortoiseGit\\bin"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Users\\littl\\.dotnet\\tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:52 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/"
+      - "D:/Git/cmd/"
+      - "D:/TortoiseGit/bin/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Users/littl/.dotnet/tools/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.com"
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.exe"
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/lld-link"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/lld-link"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "D:/Git/cmd/lld-link.com"
+      - "D:/Git/cmd/lld-link.exe"
+      - "D:/Git/cmd/lld-link"
+      - "D:/TortoiseGit/bin/lld-link.com"
+      - "D:/TortoiseGit/bin/lld-link.exe"
+      - "D:/TortoiseGit/bin/lld-link"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "D:/Microsoft VS Code/bin/lld-link.com"
+      - "D:/Microsoft VS Code/bin/lld-link.exe"
+      - "D:/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/littl/.dotnet/tools/lld-link.com"
+      - "C:/Users/littl/.dotnet/tools/lld-link.exe"
+      - "C:/Users/littl/.dotnet/tools/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts"
+        - "C:\\Program Files\\dotnet\\"
+        - "D:\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "D:\\Git\\cmd"
+        - "D:\\TortoiseGit\\bin"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Users\\littl\\.dotnet\\tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:52 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/"
+      - "D:/Git/cmd/"
+      - "D:/TortoiseGit/bin/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Users/littl/.dotnet/tools/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.com"
+    found: "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts"
+        - "C:\\Program Files\\dotnet\\"
+        - "D:\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "D:\\Git\\cmd"
+        - "D:\\TortoiseGit\\bin"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Users\\littl\\.dotnet\\tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:52 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/"
+      - "D:/Git/cmd/"
+      - "D:/TortoiseGit/bin/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Users/littl/.dotnet/tools/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt.com"
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt.exe"
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/mt.com"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/mt.exe"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/mt.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/mt.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/mt"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/mt.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/mt.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/mt"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "D:/Git/cmd/mt.com"
+      - "D:/Git/cmd/mt.exe"
+      - "D:/Git/cmd/mt"
+      - "D:/TortoiseGit/bin/mt.com"
+      - "D:/TortoiseGit/bin/mt.exe"
+      - "D:/TortoiseGit/bin/mt"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/mt.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/mt.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/mt"
+      - "D:/Microsoft VS Code/bin/mt.com"
+      - "D:/Microsoft VS Code/bin/mt.exe"
+      - "D:/Microsoft VS Code/bin/mt"
+      - "C:/Users/littl/.dotnet/tools/mt.com"
+      - "C:/Users/littl/.dotnet/tools/mt.exe"
+      - "C:/Users/littl/.dotnet/tools/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts"
+        - "C:\\Program Files\\dotnet\\"
+        - "D:\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "D:\\Git\\cmd"
+        - "D:\\TortoiseGit\\bin"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Users\\littl\\.dotnet\\tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:52 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/"
+      - "D:/Git/cmd/"
+      - "D:/TortoiseGit/bin/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Users/littl/.dotnet/tools/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lib.com"
+    found: "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts"
+        - "C:\\Program Files\\dotnet\\"
+        - "D:\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "D:\\Git\\cmd"
+        - "D:\\TortoiseGit\\bin"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Users\\littl\\.dotnet\\tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:52 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/"
+    found: "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts"
+        - "C:\\Program Files\\dotnet\\"
+        - "D:\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "D:\\Git\\cmd"
+        - "D:\\TortoiseGit\\bin"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Users\\littl\\.dotnet\\tools"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:52 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.5.4+cb4e32d21
+      鐢熸垚鍚姩鏃堕棿涓?2026/4/27 19:05:31銆?
+      
+      鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\sentry-native\\build\\CMakeFiles\\4.3.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)銆?
+      PrepareForBuild:
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\鈥濄€?
+        宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\CompilerIdCXX.tlog\\鈥濄€?
+      InitializeBuildStatus:
+        姝ｅ湪鍒涘缓鈥淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+      ClCompile:
+        D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> D:\\sentry-native\\build\\CMakeFiles\\4.3.2\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        姝ｅ湪鍒犻櫎鏂囦欢鈥淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+      宸插畬鎴愮敓鎴愰」鐩€淒:\\sentry-native\\build\\CMakeFiles\\4.3.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+      
+      宸叉垚鍔熺敓鎴愩€?
+          0 涓鍛?
+          0 涓敊璇?
+      
+      宸茬敤鏃堕棿 00:00:00.51
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        D:/sentry-native/build/CMakeFiles/4.3.2/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:52 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/"
+      - "D:/Git/cmd/"
+      - "D:/TortoiseGit/bin/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Users/littl/.dotnet/tools/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.com"
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.exe"
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/lld-link"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/lld-link"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "D:/Git/cmd/lld-link.com"
+      - "D:/Git/cmd/lld-link.exe"
+      - "D:/Git/cmd/lld-link"
+      - "D:/TortoiseGit/bin/lld-link.com"
+      - "D:/TortoiseGit/bin/lld-link.exe"
+      - "D:/TortoiseGit/bin/lld-link"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "D:/Microsoft VS Code/bin/lld-link.com"
+      - "D:/Microsoft VS Code/bin/lld-link.exe"
+      - "D:/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/littl/.dotnet/tools/lld-link.com"
+      - "C:/Users/littl/.dotnet/tools/lld-link.exe"
+      - "C:/Users/littl/.dotnet/tools/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts"
+        - "C:\\Program Files\\dotnet\\"
+        - "D:\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "D:\\Git\\cmd"
+        - "D:\\TortoiseGit\\bin"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Users\\littl\\.dotnet\\tools"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:592 (enable_language)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:565 (__windows_compiler_msvc_enable_rc)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:52 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/"
+      - "D:/Git/cmd/"
+      - "D:/TortoiseGit/bin/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Users/littl/.dotnet/tools/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "D:/cmake-4.3.2-windows-x86_64/bin/"
+      - "D:/cmake-4.3.2-windows-x86_64/sbin/"
+      - "D:/cmake-4.3.2-windows-x86_64/"
+      - "C:/Program Files/Sentry-Native/bin/"
+      - "C:/Program Files/Sentry-Native/sbin/"
+      - "C:/Program Files/Sentry-Native/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/rc.com"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/rc.exe"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/rc.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/rc.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/rc"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/rc.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/rc.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/rc"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "D:/Git/cmd/rc.com"
+      - "D:/Git/cmd/rc.exe"
+      - "D:/Git/cmd/rc"
+      - "D:/TortoiseGit/bin/rc.com"
+      - "D:/TortoiseGit/bin/rc.exe"
+      - "D:/TortoiseGit/bin/rc"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/rc.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/rc.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/rc"
+      - "D:/Microsoft VS Code/bin/rc.com"
+      - "D:/Microsoft VS Code/bin/rc.exe"
+      - "D:/Microsoft VS Code/bin/rc"
+      - "C:/Users/littl/.dotnet/tools/rc.com"
+      - "C:/Users/littl/.dotnet/tools/rc.exe"
+      - "C:/Users/littl/.dotnet/tools/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "D:/cmake-4.3.2-windows-x86_64/bin/rc.com"
+      - "D:/cmake-4.3.2-windows-x86_64/bin/rc.exe"
+      - "D:/cmake-4.3.2-windows-x86_64/bin/rc"
+      - "D:/cmake-4.3.2-windows-x86_64/sbin/rc.com"
+      - "D:/cmake-4.3.2-windows-x86_64/sbin/rc.exe"
+      - "D:/cmake-4.3.2-windows-x86_64/sbin/rc"
+      - "D:/cmake-4.3.2-windows-x86_64/rc.com"
+      - "D:/cmake-4.3.2-windows-x86_64/rc.exe"
+      - "D:/cmake-4.3.2-windows-x86_64/rc"
+      - "C:/Program Files/Sentry-Native/bin/rc.com"
+      - "C:/Program Files/Sentry-Native/bin/rc.exe"
+      - "C:/Program Files/Sentry-Native/bin/rc"
+      - "C:/Program Files/Sentry-Native/sbin/rc.com"
+      - "C:/Program Files/Sentry-Native/sbin/rc.exe"
+      - "C:/Program Files/Sentry-Native/sbin/rc"
+      - "C:/Program Files/Sentry-Native/rc.com"
+      - "C:/Program Files/Sentry-Native/rc.exe"
+      - "C:/Program Files/Sentry-Native/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts"
+        - "C:\\Program Files\\dotnet\\"
+        - "D:\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "D:\\Git\\cmd"
+        - "D:\\TortoiseGit\\bin"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Users\\littl\\.dotnet\\tools"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files/Sentry-Native"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "D:/cmake-4.3.2-windows-x86_64"
+        - "C:/Program Files/Sentry-Native"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:52 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-yu8do0"
+      binary: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-yu8do0"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-yu8do0'
+        
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_880d7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.5.4+cb4e32d21
+        鐢熸垚鍚姩鏃堕棿涓?2026/4/27 19:05:32銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yu8do0\\cmTC_880d7.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yu8do0\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_880d7.dir\\Debug\\cmTC_880d7.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_880d7.dir\\Debug\\cmTC_880d7.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_880d7.dir\\Debug\\cmTC_880d7.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_880d7.dir\\Debug\\\\" /Fd"cmTC_880d7.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\cmake-4.3.2-windows-x86_64\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.50.35729 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_880d7.dir\\Debug\\\\" /Fd"cmTC_880d7.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\cmake-4.3.2-windows-x86_64\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yu8do0\\Debug\\cmTC_880d7.exe" /INCREMENTAL /ILK:"cmTC_880d7.dir\\Debug\\cmTC_880d7.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-yu8do0/Debug/cmTC_880d7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-yu8do0/Debug/cmTC_880d7.lib" /MACHINE:X64  /machine:x64 cmTC_880d7.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_880d7.vcxproj -> D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yu8do0\\Debug\\cmTC_880d7.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_880d7.dir\\Debug\\cmTC_880d7.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_880d7.dir\\Debug\\cmTC_880d7.tlog\\cmTC_880d7.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yu8do0\\cmTC_880d7.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.48
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:52 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:52 (project)"
+    message: |
+      Running the C compiler's linker: "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:52 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-pjylxz"
+      binary: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-pjylxz"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-pjylxz'
+        
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_0cdca.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.5.4+cb4e32d21
+        鐢熸垚鍚姩鏃堕棿涓?2026/4/27 19:05:32銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pjylxz\\cmTC_0cdca.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pjylxz\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_0cdca.dir\\Debug\\cmTC_0cdca.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_0cdca.dir\\Debug\\cmTC_0cdca.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_0cdca.dir\\Debug\\cmTC_0cdca.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_0cdca.dir\\Debug\\\\" /Fd"cmTC_0cdca.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "D:\\cmake-4.3.2-windows-x86_64\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.50.35729 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_0cdca.dir\\Debug\\\\" /Fd"cmTC_0cdca.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "D:\\cmake-4.3.2-windows-x86_64\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pjylxz\\Debug\\cmTC_0cdca.exe" /INCREMENTAL /ILK:"cmTC_0cdca.dir\\Debug\\cmTC_0cdca.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-pjylxz/Debug/cmTC_0cdca.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-pjylxz/Debug/cmTC_0cdca.lib" /MACHINE:X64  /machine:x64 cmTC_0cdca.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_0cdca.vcxproj -> D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pjylxz\\Debug\\cmTC_0cdca.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_0cdca.dir\\Debug\\cmTC_0cdca.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_0cdca.dir\\Debug\\cmTC_0cdca.tlog\\cmTC_0cdca.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pjylxz\\cmTC_0cdca.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.50
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:52 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:52 (project)"
+    message: |
+      Running the CXX compiler's linker: "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "CMakeLists.txt:135 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-muu28g"
+      binary: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-muu28g"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-muu28g'
+        
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_4121d.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.5.4+cb4e32d21
+        鐢熸垚鍚姩鏃堕棿涓?2026/4/27 19:05:33銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-muu28g\\cmTC_4121d.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-muu28g\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_4121d.dir\\Debug\\cmTC_4121d.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_4121d.dir\\Debug\\cmTC_4121d.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_4121d.dir\\Debug\\cmTC_4121d.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_4121d.dir\\Debug\\\\" /Fd"cmTC_4121d.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-muu28g\\src.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.50.35729 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_4121d.dir\\Debug\\\\" /Fd"cmTC_4121d.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-muu28g\\src.c"
+          src.c
+        D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-muu28g\\src.c(1,10): error C1083: 鏃犳硶鎵撳紑鍖呮嫭鏂囦欢: 鈥減thread.h鈥? No such file or directory [D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-muu28g\\cmTC_4121d.vcxproj]
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-muu28g\\cmTC_4121d.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+        
+        鐢熸垚澶辫触銆?
+        
+        鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-muu28g\\cmTC_4121d.vcxproj鈥?榛樿鐩爣) (1) ->
+        (ClCompile 鐩爣) -> 
+          D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-muu28g\\src.c(1,10): error C1083: 鏃犳硶鎵撳紑鍖呮嫭鏂囦欢: 鈥減thread.h鈥? No such file or directory [D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-muu28g\\cmTC_4121d.vcxproj]
+        
+            0 涓鍛?
+            1 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.34
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "CMakeLists.txt:135 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-yvypmw"
+      binary: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-yvypmw"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-yvypmw'
+        
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_05747.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.5.4+cb4e32d21
+        鐢熸垚鍚姩鏃堕棿涓?2026/4/27 19:05:34銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yvypmw\\cmTC_05747.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yvypmw\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_05747.dir\\Debug\\cmTC_05747.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_05747.dir\\Debug\\cmTC_05747.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_05747.dir\\Debug\\cmTC_05747.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_05747.dir\\Debug\\\\" /Fd"cmTC_05747.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yvypmw\\CheckFunctionExists.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.50.35729 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_05747.dir\\Debug\\\\" /Fd"cmTC_05747.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yvypmw\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yvypmw\\Debug\\cmTC_05747.exe" /INCREMENTAL /ILK:"cmTC_05747.dir\\Debug\\cmTC_05747.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-yvypmw/Debug/cmTC_05747.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-yvypmw/Debug/cmTC_05747.lib" /MACHINE:X64  /machine:x64 cmTC_05747.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 鏃犳硶鎵撳紑鏂囦欢鈥減threads.lib鈥?[D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yvypmw\\cmTC_05747.vcxproj]
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yvypmw\\cmTC_05747.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+        
+        鐢熸垚澶辫触銆?
+        
+        鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yvypmw\\cmTC_05747.vcxproj鈥?榛樿鐩爣) (1) ->
+        (Link 鐩爣) -> 
+          LINK : fatal error LNK1104: 鏃犳硶鎵撳紑鏂囦欢鈥減threads.lib鈥?[D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-yvypmw\\cmTC_05747.vcxproj]
+        
+            0 涓鍛?
+            1 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.41
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "CMakeLists.txt:135 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-6egmzi"
+      binary: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-6egmzi"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-6egmzi'
+        
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_b6641.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.5.4+cb4e32d21
+        鐢熸垚鍚姩鏃堕棿涓?2026/4/27 19:05:35銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6egmzi\\cmTC_b6641.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6egmzi\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_b6641.dir\\Debug\\cmTC_b6641.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_b6641.dir\\Debug\\cmTC_b6641.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_b6641.dir\\Debug\\cmTC_b6641.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_b6641.dir\\Debug\\\\" /Fd"cmTC_b6641.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6egmzi\\CheckFunctionExists.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.50.35729 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_b6641.dir\\Debug\\\\" /Fd"cmTC_b6641.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6egmzi\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6egmzi\\Debug\\cmTC_b6641.exe" /INCREMENTAL /ILK:"cmTC_b6641.dir\\Debug\\cmTC_b6641.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-6egmzi/Debug/cmTC_b6641.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-6egmzi/Debug/cmTC_b6641.lib" /MACHINE:X64  /machine:x64 cmTC_b6641.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 鏃犳硶鎵撳紑鏂囦欢鈥減thread.lib鈥?[D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6egmzi\\cmTC_b6641.vcxproj]
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6egmzi\\cmTC_b6641.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+        
+        鐢熸垚澶辫触銆?
+        
+        鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6egmzi\\cmTC_b6641.vcxproj鈥?榛樿鐩爣) (1) ->
+        (Link 鐩爣) -> 
+          LINK : fatal error LNK1104: 鏃犳硶鎵撳紑鏂囦欢鈥減thread.lib鈥?[D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6egmzi\\cmTC_b6641.vcxproj]
+        
+            0 涓鍛?
+            1 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.43
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CheckTypeSize.cmake:462 (check_include_file)"
+      - "CMakeLists.txt:423 (check_type_size)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-athsh9"
+      binary: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-athsh9"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /utf-8"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-athsh9'
+        
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_acfb8.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.5.4+cb4e32d21
+        鐢熸垚鍚姩鏃堕棿涓?2026/4/27 19:05:35銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-athsh9\\cmTC_acfb8.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-athsh9\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_acfb8.dir\\Debug\\cmTC_acfb8.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_acfb8.dir\\Debug\\cmTC_acfb8.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_acfb8.dir\\Debug\\cmTC_acfb8.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_acfb8.dir\\Debug\\\\" /Fd"cmTC_acfb8.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue  /utf-8 "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-athsh9\\CheckIncludeFile.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.50.35729 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_acfb8.dir\\Debug\\\\" /Fd"cmTC_acfb8.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue  /utf-8 "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-athsh9\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        Link:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-athsh9\\Debug\\cmTC_acfb8.exe" /INCREMENTAL /ILK:"cmTC_acfb8.dir\\Debug\\cmTC_acfb8.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-athsh9/Debug/cmTC_acfb8.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-athsh9/Debug/cmTC_acfb8.lib" /MACHINE:X64  /machine:x64 cmTC_acfb8.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_acfb8.vcxproj -> D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-athsh9\\Debug\\cmTC_acfb8.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_acfb8.dir\\Debug\\cmTC_acfb8.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_acfb8.dir\\Debug\\cmTC_acfb8.tlog\\cmTC_acfb8.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-athsh9\\cmTC_acfb8.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.55
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CheckTypeSize.cmake:463 (check_include_file)"
+      - "CMakeLists.txt:423 (check_type_size)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-qqvwe3"
+      binary: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-qqvwe3"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /utf-8"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-qqvwe3'
+        
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_65cd7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.5.4+cb4e32d21
+        鐢熸垚鍚姩鏃堕棿涓?2026/4/27 19:05:36銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qqvwe3\\cmTC_65cd7.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qqvwe3\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_65cd7.dir\\Debug\\cmTC_65cd7.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_65cd7.dir\\Debug\\cmTC_65cd7.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_65cd7.dir\\Debug\\cmTC_65cd7.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_65cd7.dir\\Debug\\\\" /Fd"cmTC_65cd7.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue  /utf-8 "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qqvwe3\\CheckIncludeFile.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.50.35729 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_65cd7.dir\\Debug\\\\" /Fd"cmTC_65cd7.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue  /utf-8 "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qqvwe3\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        Link:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qqvwe3\\Debug\\cmTC_65cd7.exe" /INCREMENTAL /ILK:"cmTC_65cd7.dir\\Debug\\cmTC_65cd7.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-qqvwe3/Debug/cmTC_65cd7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-qqvwe3/Debug/cmTC_65cd7.lib" /MACHINE:X64  /machine:x64 cmTC_65cd7.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_65cd7.vcxproj -> D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qqvwe3\\Debug\\cmTC_65cd7.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_65cd7.dir\\Debug\\cmTC_65cd7.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_65cd7.dir\\Debug\\cmTC_65cd7.tlog\\cmTC_65cd7.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qqvwe3\\cmTC_65cd7.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.51
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CheckTypeSize.cmake:464 (check_include_file)"
+      - "CMakeLists.txt:423 (check_type_size)"
+    checks:
+      - "Looking for stddef.h"
+    directories:
+      source: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-vwvnxl"
+      binary: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-vwvnxl"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /utf-8"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STDDEF_H"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-vwvnxl'
+        
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_2d53a.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.5.4+cb4e32d21
+        鐢熸垚鍚姩鏃堕棿涓?2026/4/27 19:05:37銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vwvnxl\\cmTC_2d53a.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vwvnxl\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_2d53a.dir\\Debug\\cmTC_2d53a.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_2d53a.dir\\Debug\\cmTC_2d53a.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_2d53a.dir\\Debug\\cmTC_2d53a.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2d53a.dir\\Debug\\\\" /Fd"cmTC_2d53a.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue  /utf-8 "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vwvnxl\\CheckIncludeFile.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.50.35729 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2d53a.dir\\Debug\\\\" /Fd"cmTC_2d53a.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue  /utf-8 "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vwvnxl\\CheckIncludeFile.c"
+          CheckIncludeFile.c
+        Link:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vwvnxl\\Debug\\cmTC_2d53a.exe" /INCREMENTAL /ILK:"cmTC_2d53a.dir\\Debug\\cmTC_2d53a.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-vwvnxl/Debug/cmTC_2d53a.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-vwvnxl/Debug/cmTC_2d53a.lib" /MACHINE:X64  /machine:x64 cmTC_2d53a.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_2d53a.vcxproj -> D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vwvnxl\\Debug\\cmTC_2d53a.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_2d53a.dir\\Debug\\cmTC_2d53a.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_2d53a.dir\\Debug\\cmTC_2d53a.tlog\\cmTC_2d53a.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vwvnxl\\cmTC_2d53a.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.51
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "CMakeLists.txt:423 (check_type_size)"
+    checks:
+      - "Check size of long"
+    directories:
+      source: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-b4n8be"
+      binary: "D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-b4n8be"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /utf-8"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_CMAKE_SIZEOF_LONG"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-b4n8be'
+        
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_aab80.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.5.4+cb4e32d21
+        鐢熸垚鍚姩鏃堕棿涓?2026/4/27 19:05:38銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b4n8be\\cmTC_aab80.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b4n8be\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_aab80.dir\\Debug\\cmTC_aab80.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_aab80.dir\\Debug\\cmTC_aab80.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_aab80.dir\\Debug\\cmTC_aab80.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_aab80.dir\\Debug\\\\" /Fd"cmTC_aab80.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue  /utf-8 "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b4n8be\\CMAKE_SIZEOF_LONG.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.50.35729 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_aab80.dir\\Debug\\\\" /Fd"cmTC_aab80.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue  /utf-8 "D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b4n8be\\CMAKE_SIZEOF_LONG.c"
+          CMAKE_SIZEOF_LONG.c
+        Link:
+          D:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b4n8be\\Debug\\cmTC_aab80.exe" /INCREMENTAL /ILK:"cmTC_aab80.dir\\Debug\\cmTC_aab80.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-b4n8be/Debug/cmTC_aab80.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/sentry-native/build/CMakeFiles/CMakeScratch/TryCompile-b4n8be/Debug/cmTC_aab80.lib" /MACHINE:X64  /machine:x64 cmTC_aab80.dir\\Debug\\CMAKE_SIZEOF_LONG.obj
+          cmTC_aab80.vcxproj -> D:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b4n8be\\Debug\\cmTC_aab80.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_aab80.dir\\Debug\\cmTC_aab80.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_aab80.dir\\Debug\\cmTC_aab80.tlog\\cmTC_aab80.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\sentry-native\\build\\CMakeFiles\\CMakeScratch\\TryCompile-b4n8be\\cmTC_aab80.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.49
+        
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:61 (_cmake_find_compiler)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    mode: "program"
+    variable: "CMAKE_ASM_MASM_COMPILER"
+    description: "ASM_MASM compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ml64"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/ml64.com"
+    found: "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/ml64.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts"
+        - "C:\\Program Files\\dotnet\\"
+        - "D:\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "D:\\Git\\cmd"
+        - "D:\\TortoiseGit\\bin"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Users\\littl\\.dotnet\\tools"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files/Sentry-Native"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "D:/cmake-4.3.2-windows-x86_64"
+        - "C:/Program Files/Sentry-Native"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    message: |
+      Checking whether the ASM_MASM compiler is GNU using "--version" did not match "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      Microsoft (R) Macro Assembler (x64) Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      MASM : warning A4018:invalid command-line option : --version
+      MASM : fatal error A1017:missing source filename
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    message: |
+      Checking whether the ASM_MASM compiler is AppleClang using "--version" did not match "(Apple (clang|LLVM) version)":
+      Microsoft (R) Macro Assembler (x64) Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      MASM : warning A4018:invalid command-line option : --version
+      MASM : fatal error A1017:missing source filename
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    message: |
+      Checking whether the ASM_MASM compiler is Clang using "--version" did not match "(clang version)":
+      Microsoft (R) Macro Assembler (x64) Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      MASM : warning A4018:invalid command-line option : --version
+      MASM : fatal error A1017:missing source filename
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    message: |
+      Checking whether the ASM_MASM compiler is ARMClang using "--version" did not match "armclang":
+      Microsoft (R) Macro Assembler (x64) Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      MASM : warning A4018:invalid command-line option : --version
+      MASM : fatal error A1017:missing source filename
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    message: |
+      Checking whether the ASM_MASM compiler is OrangeC using "--version" did not match "occ \\(OrangeC\\) Version":
+      Microsoft (R) Macro Assembler (x64) Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      MASM : warning A4018:invalid command-line option : --version
+      MASM : fatal error A1017:missing source filename
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    message: |
+      Checking whether the ASM_MASM compiler is HP using "-V" did not match "HP C":
+      Microsoft (R) Macro Assembler (x64) Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      MASM : warning A4018:invalid command-line option : -V
+      MASM : fatal error A1017:missing source filename
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    message: |
+      Checking whether the ASM_MASM compiler is Intel using "--version" did not match "(ICC)":
+      Microsoft (R) Macro Assembler (x64) Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      MASM : warning A4018:invalid command-line option : --version
+      MASM : fatal error A1017:missing source filename
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    message: |
+      Checking whether the ASM_MASM compiler is IntelLLVM using "--version" did not match "(Intel[^
+      ]+oneAPI)":
+      Microsoft (R) Macro Assembler (x64) Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      MASM : warning A4018:invalid command-line option : --version
+      MASM : fatal error A1017:missing source filename
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    message: |
+      Checking whether the ASM_MASM compiler is SunPro using "-V" did not match "Sun C":
+      Microsoft (R) Macro Assembler (x64) Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      MASM : warning A4018:invalid command-line option : -V
+      MASM : fatal error A1017:missing source filename
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    message: |
+      Checking whether the ASM_MASM compiler is XL using "-qversion" did not match "XL C":
+      Microsoft (R) Macro Assembler (x64) Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      MASM : warning A4018:invalid command-line option : -qversion
+      MASM : fatal error A1017:missing source filename
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1296 (message)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    message: |
+      Checking whether the ASM_MASM compiler is MSVC using "-?" matched "Microsoft":
+      Microsoft (R) Macro Assembler (x64) Version 14.50.35729.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+              ML64 [ /options ] filelist [ /link linkoptions ]
+      
+      /Bl<linker> Use alternate linker          /Sf Generate first pass listing
+      /c Assemble without linking               /Sl<width> Set line width
+      /Cp Preserve case of user identifiers     /Sn Suppress symbol-table listing
+      /Cx Preserve case in publics, externs     /Sp<length> Set page length
+      /D<name>[=text] Define text macro         /Ss<string> Set subtitle
+      /EP Output preprocessed listing to stdout /St<string> Set title
+      /F <hex> Set stack size (bytes)           /Sx List false conditionals
+      /Fe<file> Name executable                 /Ta<file> Assemble non-.ASM file
+      /Fl[file] Generate listing                /w Same as /W0 /WX
+      /Fm[file] Generate map                    /WX Treat warnings as errors
+      /Fo<file> Name object file                /W<number> Set warning level
+      /Fr[file] Generate limited browser info   /X Ignore INCLUDE environment path
+      /FR[file] Generate full browser info      /Zd Add line number debug info
+      /I<name> Add include path                 /Zf Make all symbols public
+      /link <linker options and libraries>      /Zi Add symbolic debug info
+      /nologo Suppress copyright message        /Zp[n] Set structure alignment
+      /Sa Maximize source listing               /Zs Perform syntax check only
+      /ZH:MD5 Use MD5 for checksum in debug info
+      /ZH:SHA_256 Use SHA256 for checksum in debug info (default)
+      /Gy[-] separate functions for linker      /quiet Suppress 'Assembling' message
+      /errorReport:<option> Deprecated. Report internal assembler errors to Microsoft
+          none - do not send report
+          prompt - prompt to immediately send report
+          queue - at next admin logon, prompt to send report
+          send - send report automatically
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:267 (include)"
+      - "D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeDetermineASM_MASMCompiler.cmake:17 (include)"
+      - "external/crashpad/CMakeLists.txt:56 (enable_language)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/"
+      - "D:/Git/cmd/"
+      - "D:/TortoiseGit/bin/"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Users/littl/.dotnet/tools/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "D:/cmake-4.3.2-windows-x86_64/bin/"
+      - "D:/cmake-4.3.2-windows-x86_64/sbin/"
+      - "D:/cmake-4.3.2-windows-x86_64/"
+      - "C:/Program Files/Sentry-Native/bin/"
+      - "C:/Program Files/Sentry-Native/sbin/"
+      - "C:/Program Files/Sentry-Native/"
+    searched_directories:
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.com"
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.exe"
+      - "D:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft/Edge/Application/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/lld-link"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Python314/Scripts/lld-link"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "D:/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "D:/Git/cmd/lld-link.com"
+      - "D:/Git/cmd/lld-link.exe"
+      - "D:/Git/cmd/lld-link"
+      - "D:/TortoiseGit/bin/lld-link.com"
+      - "D:/TortoiseGit/bin/lld-link.exe"
+      - "D:/TortoiseGit/bin/lld-link"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/littl/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "D:/Microsoft VS Code/bin/lld-link.com"
+      - "D:/Microsoft VS Code/bin/lld-link.exe"
+      - "D:/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/littl/.dotnet/tools/lld-link.com"
+      - "C:/Users/littl/.dotnet/tools/lld-link.exe"
+      - "C:/Users/littl/.dotnet/tools/lld-link"
+      - "C:/Program Files/bin/lld-link.com"
+      - "C:/Program Files/bin/lld-link.exe"
+      - "C:/Program Files/bin/lld-link"
+      - "C:/Program Files/sbin/lld-link.com"
+      - "C:/Program Files/sbin/lld-link.exe"
+      - "C:/Program Files/sbin/lld-link"
+      - "C:/Program Files/lld-link.com"
+      - "C:/Program Files/lld-link.exe"
+      - "C:/Program Files/lld-link"
+      - "C:/Program Files (x86)/bin/lld-link.com"
+      - "C:/Program Files (x86)/bin/lld-link.exe"
+      - "C:/Program Files (x86)/bin/lld-link"
+      - "C:/Program Files (x86)/sbin/lld-link.com"
+      - "C:/Program Files (x86)/sbin/lld-link.exe"
+      - "C:/Program Files (x86)/sbin/lld-link"
+      - "C:/Program Files (x86)/lld-link.com"
+      - "C:/Program Files (x86)/lld-link.exe"
+      - "C:/Program Files (x86)/lld-link"
+      - "D:/cmake-4.3.2-windows-x86_64/bin/lld-link.com"
+      - "D:/cmake-4.3.2-windows-x86_64/bin/lld-link.exe"
+      - "D:/cmake-4.3.2-windows-x86_64/bin/lld-link"
+      - "D:/cmake-4.3.2-windows-x86_64/sbin/lld-link.com"
+      - "D:/cmake-4.3.2-windows-x86_64/sbin/lld-link.exe"
+      - "D:/cmake-4.3.2-windows-x86_64/sbin/lld-link"
+      - "D:/cmake-4.3.2-windows-x86_64/lld-link.com"
+      - "D:/cmake-4.3.2-windows-x86_64/lld-link.exe"
+      - "D:/cmake-4.3.2-windows-x86_64/lld-link"
+      - "C:/Program Files/Sentry-Native/bin/lld-link.com"
+      - "C:/Program Files/Sentry-Native/bin/lld-link.exe"
+      - "C:/Program Files/Sentry-Native/bin/lld-link"
+      - "C:/Program Files/Sentry-Native/sbin/lld-link.com"
+      - "C:/Program Files/Sentry-Native/sbin/lld-link.exe"
+      - "C:/Program Files/Sentry-Native/sbin/lld-link"
+      - "C:/Program Files/Sentry-Native/lld-link.com"
+      - "C:/Program Files/Sentry-Native/lld-link.exe"
+      - "C:/Program Files/Sentry-Native/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Program Files (x86)\\Microsoft\\Edge\\Application"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts"
+        - "C:\\Program Files\\dotnet\\"
+        - "D:\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "D:\\Git\\cmd"
+        - "D:\\TortoiseGit\\bin"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\littl\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Users\\littl\\.dotnet\\tools"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files/Sentry-Native"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "D:/cmake-4.3.2-windows-x86_64"
+        - "C:/Program Files/Sentry-Native"
+...

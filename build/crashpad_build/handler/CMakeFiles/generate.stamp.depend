@@ -1,0 +1,5 @@
+# CMake generation dependency list for this directory.
+D:/Dump/sentry-native/external/crashpad/handler/CMakeLists.txt
+D:/Dump/sentry-native/sentry.rc.in
+D:/sentry-native/build/crashpad_build/handler/crashpad_handler.rc.in
+D:/sentry-native/build/crashpad_build/handler/crashpad_wer.rc.in

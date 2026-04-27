@@ -1,0 +1,3 @@
+﻿  Building Custom Rule D:/Dump/sentry-native/tests/fixtures/screenshot/CMakeLists.txt
+  screenshot_win32.c
+  sentry_screenshot.vcxproj -> D:\sentry-native\build\tests\fixtures\screenshot\Release\sentry_screenshot.exe

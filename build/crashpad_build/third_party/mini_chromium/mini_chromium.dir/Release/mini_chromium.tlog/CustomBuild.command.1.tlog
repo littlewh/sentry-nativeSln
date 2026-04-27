@@ -1,0 +1,10 @@
+^D:\DUMP\SENTRY-NATIVE\EXTERNAL\CRASHPAD\THIRD_PARTY\MINI_CHROMIUM\CMAKELISTS.TXT
+setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/crashpad_build/third_party/mini_chromium/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

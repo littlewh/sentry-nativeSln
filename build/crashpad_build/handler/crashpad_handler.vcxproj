@@ -1,0 +1,491 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{933BA6C3-F6BB-3B29-9A8C-3748FD1436E5}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>crashpad_handler</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\sentry-native\build\crashpad_build\handler\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">crashpad_handler.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">crashpad_handler</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\sentry-native\build\crashpad_build\handler\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">crashpad_handler.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">crashpad_handler</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\sentry-native\build\crashpad_build\handler\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">crashpad_handler.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">crashpad_handler</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\sentry-native\build\crashpad_build\handler\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">crashpad_handler.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">crashpad_handler</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /utf-8 /FS /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4100;4127;4324;4351;4577;4996</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <MASM>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <IncludePaths>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(IncludePaths)</IncludePaths>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </MASM>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\client\Debug\crashpad_client.lib;..\third_party\getopt\Debug\crashpad_getopt.lib;Debug\crashpad_handler_lib.lib;..\minidump\Debug\crashpad_minidump.lib;..\snapshot\Debug\crashpad_snapshot.lib;..\tools\Debug\crashpad_tools.lib;..\util\Debug\crashpad_util.lib;..\third_party\mini_chromium\Debug\mini_chromium.lib;..\third_party\getopt\Debug\crashpad_getopt.lib;..\client\Debug\crashpad_client.lib;rpcrt4.lib;powrprof.lib;..\util\Debug\crashpad_util.lib;..\third_party\mpack\Debug\crashpad_mpack.lib;..\third_party\zlib\Debug\crashpad_zlib.lib;user32.lib;version.lib;winhttp.lib;..\third_party\mini_chromium\Debug\mini_chromium.lib;advapi32.lib;kernel32.lib;..\compat\Debug\crashpad_compat.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/sentry-native/build/crashpad_build/handler/Debug/crashpad_handler.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/sentry-native/build/crashpad_build/handler/Debug/crashpad_handler.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /utf-8 /FS /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>4100;4127;4324;4351;4577;4996</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <MASM>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <IncludePaths>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(IncludePaths)</IncludePaths>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </MASM>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\client\Release\crashpad_client.lib;..\third_party\getopt\Release\crashpad_getopt.lib;Release\crashpad_handler_lib.lib;..\minidump\Release\crashpad_minidump.lib;..\snapshot\Release\crashpad_snapshot.lib;..\tools\Release\crashpad_tools.lib;..\util\Release\crashpad_util.lib;..\third_party\mini_chromium\Release\mini_chromium.lib;..\third_party\getopt\Release\crashpad_getopt.lib;..\client\Release\crashpad_client.lib;rpcrt4.lib;powrprof.lib;..\util\Release\crashpad_util.lib;..\third_party\mpack\Release\crashpad_mpack.lib;..\third_party\zlib\Release\crashpad_zlib.lib;user32.lib;version.lib;winhttp.lib;..\third_party\mini_chromium\Release\mini_chromium.lib;advapi32.lib;kernel32.lib;..\compat\Release\crashpad_compat.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/sentry-native/build/crashpad_build/handler/Release/crashpad_handler.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/sentry-native/build/crashpad_build/handler/Release/crashpad_handler.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /utf-8 /FS /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>4100;4127;4324;4351;4577;4996</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <MASM>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <IncludePaths>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(IncludePaths)</IncludePaths>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </MASM>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\client\MinSizeRel\crashpad_client.lib;..\third_party\getopt\MinSizeRel\crashpad_getopt.lib;MinSizeRel\crashpad_handler_lib.lib;..\minidump\MinSizeRel\crashpad_minidump.lib;..\snapshot\MinSizeRel\crashpad_snapshot.lib;..\tools\MinSizeRel\crashpad_tools.lib;..\util\MinSizeRel\crashpad_util.lib;..\third_party\mini_chromium\MinSizeRel\mini_chromium.lib;..\third_party\getopt\MinSizeRel\crashpad_getopt.lib;..\client\MinSizeRel\crashpad_client.lib;rpcrt4.lib;powrprof.lib;..\util\MinSizeRel\crashpad_util.lib;..\third_party\mpack\MinSizeRel\crashpad_mpack.lib;..\third_party\zlib\MinSizeRel\crashpad_zlib.lib;user32.lib;version.lib;winhttp.lib;..\third_party\mini_chromium\MinSizeRel\mini_chromium.lib;advapi32.lib;kernel32.lib;..\compat\MinSizeRel\crashpad_compat.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/sentry-native/build/crashpad_build/handler/MinSizeRel/crashpad_handler.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/sentry-native/build/crashpad_build/handler/MinSizeRel/crashpad_handler.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8 /utf-8 /FS /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4100;4127;4324;4351;4577;4996</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <MASM>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CRASHPAD_FLOCK_ALWAYS_SUPPORTED=1;CRASHPAD_LSS_SOURCE_EMBEDDED;NOMINMAX;UNICODE;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;_HAS_EXCEPTIONS=0;_UNICODE;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <IncludePaths>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(IncludePaths)</IncludePaths>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </MASM>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\getopt;D:\Dump\sentry-native\external\crashpad\snapshot;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>..\client\RelWithDebInfo\crashpad_client.lib;..\third_party\getopt\RelWithDebInfo\crashpad_getopt.lib;RelWithDebInfo\crashpad_handler_lib.lib;..\minidump\RelWithDebInfo\crashpad_minidump.lib;..\snapshot\RelWithDebInfo\crashpad_snapshot.lib;..\tools\RelWithDebInfo\crashpad_tools.lib;..\util\RelWithDebInfo\crashpad_util.lib;..\third_party\mini_chromium\RelWithDebInfo\mini_chromium.lib;..\third_party\getopt\RelWithDebInfo\crashpad_getopt.lib;..\client\RelWithDebInfo\crashpad_client.lib;rpcrt4.lib;powrprof.lib;..\util\RelWithDebInfo\crashpad_util.lib;..\third_party\mpack\RelWithDebInfo\crashpad_mpack.lib;..\third_party\zlib\RelWithDebInfo\crashpad_zlib.lib;user32.lib;version.lib;winhttp.lib;..\third_party\mini_chromium\RelWithDebInfo\mini_chromium.lib;advapi32.lib;kernel32.lib;..\compat\RelWithDebInfo\crashpad_compat.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/sentry-native/build/crashpad_build/handler/RelWithDebInfo/crashpad_handler.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/sentry-native/build/crashpad_build/handler/RelWithDebInfo/crashpad_handler.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Dump\sentry-native\external\crashpad\handler\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/Dump/sentry-native/external/crashpad/handler/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/crashpad_build/handler/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Dump\sentry-native\sentry.rc.in;D:\sentry-native\build\crashpad_build\handler\crashpad_handler.rc.in;D:\sentry-native\build\crashpad_build\handler\crashpad_wer.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\sentry-native\build\crashpad_build\handler\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/Dump/sentry-native/external/crashpad/handler/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/crashpad_build/handler/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Dump\sentry-native\sentry.rc.in;D:\sentry-native\build\crashpad_build\handler\crashpad_handler.rc.in;D:\sentry-native\build\crashpad_build\handler\crashpad_wer.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\sentry-native\build\crashpad_build\handler\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/Dump/sentry-native/external/crashpad/handler/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/crashpad_build/handler/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Dump\sentry-native\sentry.rc.in;D:\sentry-native\build\crashpad_build\handler\crashpad_handler.rc.in;D:\sentry-native\build\crashpad_build\handler\crashpad_wer.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\sentry-native\build\crashpad_build\handler\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/Dump/sentry-native/external/crashpad/handler/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/crashpad_build/handler/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Dump\sentry-native\sentry.rc.in;D:\sentry-native\build\crashpad_build\handler\crashpad_handler.rc.in;D:\sentry-native\build\crashpad_build\handler\crashpad_wer.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\sentry-native\build\crashpad_build\handler\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\Dump\sentry-native\external\crashpad\handler\main.cc" />
+    <ResourceCompile Include="D:\sentry-native\build\crashpad_build\handler\Debug\crashpad_handler.rc">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+      <ObjectFileName>$(IntDir)Debug/crashpad_handler.rc.res</ObjectFileName>
+    </ResourceCompile>
+    <ResourceCompile Include="D:\sentry-native\build\crashpad_build\handler\Release\crashpad_handler.rc">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+      <ObjectFileName>$(IntDir)Release/crashpad_handler.rc.res</ObjectFileName>
+    </ResourceCompile>
+    <ResourceCompile Include="D:\sentry-native\build\crashpad_build\handler\MinSizeRel\crashpad_handler.rc">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+      <ObjectFileName>$(IntDir)MinSizeRel/crashpad_handler.rc.res</ObjectFileName>
+    </ResourceCompile>
+    <ResourceCompile Include="D:\sentry-native\build\crashpad_build\handler\RelWithDebInfo\crashpad_handler.rc">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ObjectFileName>$(IntDir)RelWithDebInfo/crashpad_handler.rc.res</ObjectFileName>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\sentry-native\build\ZERO_CHECK.vcxproj">
+      <Project>{09C783CC-179B-3351-AF07-4D9B5AEA964F}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\client\crashpad_client.vcxproj">
+      <Project>{F7634B0E-3F1A-3841-B0B4-98655A7E97AA}</Project>
+      <Name>crashpad_client</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\compat\crashpad_compat.vcxproj">
+      <Project>{E233D9DB-9A04-34C3-9DEA-C2767EDDE665}</Project>
+      <Name>crashpad_compat</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\third_party\getopt\crashpad_getopt.vcxproj">
+      <Project>{F0AEB7E9-040B-3868-A9F6-B8BAF0822A3D}</Project>
+      <Name>crashpad_getopt</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\handler\crashpad_handler_lib.vcxproj">
+      <Project>{E8445D80-594B-3A35-8B76-75A378AC73E9}</Project>
+      <Name>crashpad_handler_lib</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\minidump\crashpad_minidump.vcxproj">
+      <Project>{3EB1C252-A523-3F24-BDC9-DA755A23DA2A}</Project>
+      <Name>crashpad_minidump</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\third_party\mpack\crashpad_mpack.vcxproj">
+      <Project>{B221666C-2981-34F2-B154-604CC3344B83}</Project>
+      <Name>crashpad_mpack</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\snapshot\crashpad_snapshot.vcxproj">
+      <Project>{04E4CE8D-BF89-3E4B-B001-5BA8641D943F}</Project>
+      <Name>crashpad_snapshot</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\tools\crashpad_tools.vcxproj">
+      <Project>{F32EE39A-E3D0-30DA-BB90-CB0C2AB0D546}</Project>
+      <Name>crashpad_tools</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\util\crashpad_util.vcxproj">
+      <Project>{0D919477-B7ED-3ACB-A9EA-5F9D9D31C05E}</Project>
+      <Name>crashpad_util</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.vcxproj">
+      <Project>{B8DCDDA6-0E6C-3CAD-BBBB-A200C5A73CA2}</Project>
+      <Name>crashpad_zlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\third_party\mini_chromium\mini_chromium.vcxproj">
+      <Project>{254AEBCD-734E-368A-B50B-9285260BDDB3}</Project>
+      <Name>mini_chromium</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.targets" />
+  </ImportGroup>
+</Project>

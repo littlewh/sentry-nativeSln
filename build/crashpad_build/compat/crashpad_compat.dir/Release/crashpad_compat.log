@@ -1,0 +1,5 @@
+﻿  Building Custom Rule D:/Dump/sentry-native/external/crashpad/compat/CMakeLists.txt
+  strings.cc
+  time.cc
+  正在生成代码...
+  crashpad_compat.vcxproj -> D:\sentry-native\build\crashpad_build\compat\Release\crashpad_compat.lib

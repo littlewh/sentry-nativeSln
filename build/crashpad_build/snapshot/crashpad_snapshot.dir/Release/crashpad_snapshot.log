@@ -1,0 +1,37 @@
+﻿  Building Custom Rule D:/Dump/sentry-native/external/crashpad/snapshot/CMakeLists.txt
+  annotation_snapshot.cc
+  capture_memory.cc
+  cpu_context.cc
+  crashpad_info_client_options.cc
+  handle_snapshot.cc
+  memory_snapshot.cc
+  exception_snapshot_minidump.cc
+  memory_snapshot_minidump.cc
+  minidump_annotation_reader.cc
+  minidump_context_converter.cc
+  minidump_simple_string_dictionary_reader.cc
+  minidump_string_list_reader.cc
+  minidump_string_reader.cc
+  module_snapshot_minidump.cc
+  process_snapshot_minidump.cc
+  system_snapshot_minidump.cc
+  thread_snapshot_minidump.cc
+  unloaded_module_snapshot.cc
+  crashpad_info_reader.cc
+  capture_memory_delegate_win.cc
+  正在生成代码...
+  正在编译...
+  cpu_context_win.cc
+  exception_snapshot_win.cc
+  memory_map_region_snapshot_win.cc
+  module_snapshot_win.cc
+  pe_image_annotations_reader.cc
+  pe_image_reader.cc
+  pe_image_resource_reader.cc
+  process_reader_win.cc
+  process_snapshot_win.cc
+  process_subrange_reader.cc
+  system_snapshot_win.cc
+  thread_snapshot_win.cc
+  正在生成代码...
+  crashpad_snapshot.vcxproj -> D:\sentry-native\build\crashpad_build\snapshot\Release\crashpad_snapshot.lib

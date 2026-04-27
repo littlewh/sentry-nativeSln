@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Dump\sentry-native\external\crashpad\handler\main.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Dump\sentry-native\external\crashpad\handler\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="D:\sentry-native\build\crashpad_build\handler\Debug\crashpad_handler.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="D:\sentry-native\build\crashpad_build\handler\Release\crashpad_handler.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="D:\sentry-native\build\crashpad_build\handler\MinSizeRel\crashpad_handler.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+    <ResourceCompile Include="D:\sentry-native\build\crashpad_build\handler\RelWithDebInfo\crashpad_handler.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{1EECC0BF-4313-3017-A40A-65BD6265E38E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

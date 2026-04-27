@@ -1,0 +1,10 @@
+^D:\SENTRY-NATIVE\BUILD\CMAKEFILES\3A7A1BAB0B7F459377FFB369FC9EB164\GENERATE.STAMP.RULE
+setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/sentry-native/build/Sentry-Native.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

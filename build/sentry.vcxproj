@@ -1,0 +1,571 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{D5FAC62B-2E71-33D8-AB2F-C33C63239C8D}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>sentry</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\sentry-native\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">sentry.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">sentry</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\sentry-native\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">sentry.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">sentry</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\sentry-native\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">sentry.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">sentry</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\sentry-native\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">sentry.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">sentry</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4127;5105</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="Debug";sentry_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR=\"Debug\";sentry_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <MASM>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="Debug";sentry_EXPORTS</PreprocessorDefinitions>
+      <IncludePaths>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(IncludePaths)</IncludePaths>
+      <AdditionalOptions>%(AdditionalOptions) /W4 /wd5105</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </MASM>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>dbghelp.lib;shlwapi.lib;version.lib;synchronization.lib;winhttp.lib;crashpad_build\client\Debug\crashpad_client.lib;crashpad_build\util\Debug\crashpad_util.lib;crashpad_build\compat\Debug\crashpad_compat.lib;crashpad_build\third_party\mpack\Debug\crashpad_mpack.lib;crashpad_build\third_party\zlib\Debug\crashpad_zlib.lib;user32.lib;version.lib;winhttp.lib;crashpad_build\third_party\mini_chromium\Debug\mini_chromium.lib;advapi32.lib;kernel32.lib;rpcrt4.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/sentry-native/build/Debug/sentry.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/sentry-native/build/Debug/sentry.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>4127;5105</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="Release";sentry_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR=\"Release\";sentry_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <MASM>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="Release";sentry_EXPORTS</PreprocessorDefinitions>
+      <IncludePaths>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(IncludePaths)</IncludePaths>
+      <AdditionalOptions>%(AdditionalOptions) /W4 /wd5105</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </MASM>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>dbghelp.lib;shlwapi.lib;version.lib;synchronization.lib;winhttp.lib;crashpad_build\client\Release\crashpad_client.lib;crashpad_build\util\Release\crashpad_util.lib;crashpad_build\compat\Release\crashpad_compat.lib;crashpad_build\third_party\mpack\Release\crashpad_mpack.lib;crashpad_build\third_party\zlib\Release\crashpad_zlib.lib;user32.lib;version.lib;winhttp.lib;crashpad_build\third_party\mini_chromium\Release\mini_chromium.lib;advapi32.lib;kernel32.lib;rpcrt4.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/sentry-native/build/Release/sentry.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/sentry-native/build/Release/sentry.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>4127;5105</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="MinSizeRel";sentry_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR=\"MinSizeRel\";sentry_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <MASM>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="MinSizeRel";sentry_EXPORTS</PreprocessorDefinitions>
+      <IncludePaths>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(IncludePaths)</IncludePaths>
+      <AdditionalOptions>%(AdditionalOptions) /W4 /wd5105</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </MASM>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>dbghelp.lib;shlwapi.lib;version.lib;synchronization.lib;winhttp.lib;crashpad_build\client\MinSizeRel\crashpad_client.lib;crashpad_build\util\MinSizeRel\crashpad_util.lib;crashpad_build\compat\MinSizeRel\crashpad_compat.lib;crashpad_build\third_party\mpack\MinSizeRel\crashpad_mpack.lib;crashpad_build\third_party\zlib\MinSizeRel\crashpad_zlib.lib;user32.lib;version.lib;winhttp.lib;crashpad_build\third_party\mini_chromium\MinSizeRel\mini_chromium.lib;advapi32.lib;kernel32.lib;rpcrt4.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/sentry-native/build/MinSizeRel/sentry.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/sentry-native/build/MinSizeRel/sentry.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4127;5105</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="RelWithDebInfo";sentry_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR=\"RelWithDebInfo\";sentry_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <MASM>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;SENTRY_BACKEND_CRASHPAD;SENTRY_WITH_UNWINDER_DBGHELP;SENTRY_HANDLER_STACK_SIZE=64;SENTRY_THREAD_STACK_GUARANTEE_FACTOR=10;SENTRY_THREAD_STACK_GUARANTEE_AUTO_INIT;SENTRY_BUILD_SHARED;SIZEOF_LONG=4;_WIN32_WINNT=0x0A00;CRASHPAD_ZLIB_SOURCE_EMBEDDED;ZLIB_CONST;CMAKE_INTDIR="RelWithDebInfo";sentry_EXPORTS</PreprocessorDefinitions>
+      <IncludePaths>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(IncludePaths)</IncludePaths>
+      <AdditionalOptions>%(AdditionalOptions) /W4 /wd5105</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </MASM>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Dump\sentry-native\include;D:\Dump\sentry-native\src;D:\Dump\sentry-native\external\crashpad;D:\Dump\sentry-native\external\crashpad\compat\win;D:\Dump\sentry-native\external\crashpad\third_party\mpack;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium\mini_chromium;D:\Dump\sentry-native\external\crashpad\third_party\mini_chromium;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>dbghelp.lib;shlwapi.lib;version.lib;synchronization.lib;winhttp.lib;crashpad_build\client\RelWithDebInfo\crashpad_client.lib;crashpad_build\util\RelWithDebInfo\crashpad_util.lib;crashpad_build\compat\RelWithDebInfo\crashpad_compat.lib;crashpad_build\third_party\mpack\RelWithDebInfo\crashpad_mpack.lib;crashpad_build\third_party\zlib\RelWithDebInfo\crashpad_zlib.lib;user32.lib;version.lib;winhttp.lib;crashpad_build\third_party\mini_chromium\RelWithDebInfo\mini_chromium.lib;advapi32.lib;kernel32.lib;rpcrt4.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/sentry-native/build/RelWithDebInfo/sentry.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/sentry-native/build/RelWithDebInfo/sentry.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Dump\sentry-native\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/Dump/sentry-native/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Dump\sentry-native\cmake\utils.cmake;D:\Dump\sentry-native\sentry-config.cmake.in;D:\Dump\sentry-native\sentry.rc.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeRCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFile.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckLibraryExists.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckTypeSize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageMessage.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindThreads.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeSystem.cmake;D:\sentry-native\build\sentry.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\sentry-native\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/Dump/sentry-native/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Dump\sentry-native\cmake\utils.cmake;D:\Dump\sentry-native\sentry-config.cmake.in;D:\Dump\sentry-native\sentry.rc.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeRCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFile.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckLibraryExists.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckTypeSize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageMessage.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindThreads.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeSystem.cmake;D:\sentry-native\build\sentry.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\sentry-native\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/Dump/sentry-native/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Dump\sentry-native\cmake\utils.cmake;D:\Dump\sentry-native\sentry-config.cmake.in;D:\Dump\sentry-native\sentry.rc.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeRCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFile.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckLibraryExists.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckTypeSize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageMessage.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindThreads.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeSystem.cmake;D:\sentry-native\build\sentry.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\sentry-native\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/Dump/sentry-native/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Dump\sentry-native\cmake\utils.cmake;D:\Dump\sentry-native\sentry-config.cmake.in;D:\Dump\sentry-native\sentry.rc.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeRCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFile.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckLibraryExists.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckTypeSize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageMessage.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindThreads.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeSystem.cmake;D:\sentry-native\build\sentry.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\sentry-native\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\Dump\sentry-native\vendor\mpack.c">
+      <WarningLevel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">TurnOffAllWarnings</WarningLevel>
+      <WarningLevel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">TurnOffAllWarnings</WarningLevel>
+      <WarningLevel Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">TurnOffAllWarnings</WarningLevel>
+      <WarningLevel Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">TurnOffAllWarnings</WarningLevel>
+    </ClCompile>
+    <ClInclude Include="D:\Dump\sentry-native\include\sentry.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_alloc.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_alloc.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_attachment.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_attachment.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_backend.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_backend.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_batcher.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_batcher.h" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_boot.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_client_report.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_client_report.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_core.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_core.h" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_cpu_relax.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_database.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_database.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_envelope.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_envelope.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_hint.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_hint.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_info.c" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_json.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_json.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_logger.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_logger.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_logs.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_logs.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_metrics.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_metrics.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_options.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_options.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_os.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_os.h" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_path.h" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_process.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_ratelimiter.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_ratelimiter.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_retry.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_retry.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_ringbuffer.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_ringbuffer.h" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_sampling_context.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_scope.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_scope.h" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_screenshot.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_session.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_session.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_slice.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_slice.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_string.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_string.h" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_symbolizer.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_sync.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_sync.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_transport.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_transport.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_utils.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_utils.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_uuid.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_uuid.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_value.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_value.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_tracing.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_tracing.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\path\sentry_path.c" />
+    <ClCompile Include="D:\Dump\sentry-native\src\screenshot\sentry_screenshot.c" />
+    <ClCompile Include="D:\Dump\sentry-native\src\transports\sentry_disk_transport.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\transports\sentry_disk_transport.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\transports\sentry_function_transport.c" />
+    <ClCompile Include="D:\Dump\sentry-native\src\transports\sentry_http_transport.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\transports\sentry_http_transport.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\unwinder\sentry_unwinder.c" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_random.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_random.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\sentry_windows_dbghelp.c" />
+    <ClInclude Include="D:\Dump\sentry-native\src\sentry_windows_dbghelp.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\path\sentry_path_windows.c" />
+    <ClCompile Include="D:\Dump\sentry-native\src\process\sentry_process_windows.c" />
+    <ClCompile Include="D:\Dump\sentry-native\src\symbolizer\sentry_symbolizer_windows.c" />
+    <ClCompile Include="D:\Dump\sentry-native\src\modulefinder\sentry_modulefinder_windows.c" />
+    <ClCompile Include="D:\Dump\sentry-native\src\transports\sentry_http_transport_winhttp.c" />
+    <ClCompile Include="D:\Dump\sentry-native\src\backends\sentry_backend_crashpad.cpp" />
+    <ClInclude Include="D:\Dump\sentry-native\src\unwinder\sentry_unwinder.h" />
+    <ClCompile Include="D:\Dump\sentry-native\src\unwinder\sentry_unwinder_dbghelp.c" />
+    <ClCompile Include="D:\Dump\sentry-native\src\screenshot\sentry_screenshot_windows.c" />
+    <ResourceCompile Include="D:\sentry-native\build\Debug\sentry.rc">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+      <ObjectFileName>$(IntDir)Debug/sentry.rc.res</ObjectFileName>
+    </ResourceCompile>
+    <ResourceCompile Include="D:\sentry-native\build\Release\sentry.rc">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+      <ObjectFileName>$(IntDir)Release/sentry.rc.res</ObjectFileName>
+    </ResourceCompile>
+    <ResourceCompile Include="D:\sentry-native\build\MinSizeRel\sentry.rc">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+      <ObjectFileName>$(IntDir)MinSizeRel/sentry.rc.res</ObjectFileName>
+    </ResourceCompile>
+    <ResourceCompile Include="D:\sentry-native\build\RelWithDebInfo\sentry.rc">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ObjectFileName>$(IntDir)RelWithDebInfo/sentry.rc.res</ObjectFileName>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\sentry-native\build\ZERO_CHECK.vcxproj">
+      <Project>{09C783CC-179B-3351-AF07-4D9B5AEA964F}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\client\crashpad_client.vcxproj">
+      <Project>{F7634B0E-3F1A-3841-B0B4-98655A7E97AA}</Project>
+      <Name>crashpad_client</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\compat\crashpad_compat.vcxproj">
+      <Project>{E233D9DB-9A04-34C3-9DEA-C2767EDDE665}</Project>
+      <Name>crashpad_compat</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\handler\crashpad_handler.vcxproj">
+      <Project>{933BA6C3-F6BB-3B29-9A8C-3748FD1436E5}</Project>
+      <Name>crashpad_handler</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\third_party\mpack\crashpad_mpack.vcxproj">
+      <Project>{B221666C-2981-34F2-B154-604CC3344B83}</Project>
+      <Name>crashpad_mpack</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\util\crashpad_util.vcxproj">
+      <Project>{0D919477-B7ED-3ACB-A9EA-5F9D9D31C05E}</Project>
+      <Name>crashpad_util</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\handler\crashpad_wer.vcxproj">
+      <Project>{7BA9D730-6B33-3715-AF69-BEDECFFB2950}</Project>
+      <Name>crashpad_wer</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.vcxproj">
+      <Project>{B8DCDDA6-0E6C-3CAD-BBBB-A200C5A73CA2}</Project>
+      <Name>crashpad_zlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\third_party\mini_chromium\mini_chromium.vcxproj">
+      <Project>{254AEBCD-734E-368A-B50B-9285260BDDB3}</Project>
+      <Name>mini_chromium</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.targets" />
+  </ImportGroup>
+</Project>

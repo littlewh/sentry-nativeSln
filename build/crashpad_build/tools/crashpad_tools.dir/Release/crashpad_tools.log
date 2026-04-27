@@ -1,0 +1,3 @@
+﻿  Building Custom Rule D:/Dump/sentry-native/external/crashpad/tools/CMakeLists.txt
+  tool_support.cc
+  crashpad_tools.vcxproj -> D:\sentry-native\build\crashpad_build\tools\Release\crashpad_tools.lib

@@ -1,0 +1,26 @@
+﻿  Building Custom Rule D:/Dump/sentry-native/external/crashpad/third_party/mini_chromium/CMakeLists.txt
+  alias.cc
+  file_path.cc
+  file_util.cc
+  scoped_file.cc
+  logging.cc
+  memory.cc
+  rand_util.cc
+  pattern.cc
+  strcat.cc
+  string_number_conversions.cc
+  stringprintf.cc
+  utf_string_conversions.cc
+  lock.cc
+  icu_utf.cc
+  thread_local_storage.cc
+  utf_string_conversion_utils.cc
+  page_size_win.cc
+  scoped_clear_last_error_win.cc
+  string_util_win.cc
+  lock_impl_win.cc
+  正在生成代码...
+  正在编译...
+  thread_local_storage_win.cc
+  正在生成代码...
+  mini_chromium.vcxproj -> D:\sentry-native\build\crashpad_build\third_party\mini_chromium\Release\mini_chromium.lib

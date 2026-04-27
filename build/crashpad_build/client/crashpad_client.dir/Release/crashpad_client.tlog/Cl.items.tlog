@@ -1,0 +1,8 @@
+D:\Dump\sentry-native\external\crashpad\client\annotation.cc;D:\sentry-native\build\crashpad_build\client\crashpad_client.dir\Release\annotation.obj
+D:\Dump\sentry-native\external\crashpad\client\annotation_list.cc;D:\sentry-native\build\crashpad_build\client\crashpad_client.dir\Release\annotation_list.obj
+D:\Dump\sentry-native\external\crashpad\client\crash_report_database.cc;D:\sentry-native\build\crashpad_build\client\crashpad_client.dir\Release\crash_report_database.obj
+D:\Dump\sentry-native\external\crashpad\client\crashpad_info.cc;D:\sentry-native\build\crashpad_build\client\crashpad_client.dir\Release\crashpad_info.obj
+D:\Dump\sentry-native\external\crashpad\client\prune_crash_reports.cc;D:\sentry-native\build\crashpad_build\client\crashpad_client.dir\Release\prune_crash_reports.obj
+D:\Dump\sentry-native\external\crashpad\client\settings.cc;D:\sentry-native\build\crashpad_build\client\crashpad_client.dir\Release\settings.obj
+D:\Dump\sentry-native\external\crashpad\client\crash_report_database_win.cc;D:\sentry-native\build\crashpad_build\client\crashpad_client.dir\Release\crash_report_database_win.obj
+D:\Dump\sentry-native\external\crashpad\client\crashpad_client_win.cc;D:\sentry-native\build\crashpad_build\client\crashpad_client.dir\Release\crashpad_client_win.obj

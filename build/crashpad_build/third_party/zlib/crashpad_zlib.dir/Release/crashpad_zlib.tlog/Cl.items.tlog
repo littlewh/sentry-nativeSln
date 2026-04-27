@@ -1,0 +1,16 @@
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\adler32.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\adler32.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\compress.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\compress.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\crc32.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\crc32.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\deflate.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\deflate.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\gzclose.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\gzclose.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\gzlib.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\gzlib.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\gzread.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\gzread.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\gzwrite.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\gzwrite.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\infback.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\infback.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\inffast.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\inffast.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\inflate.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\inflate.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\inftrees.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\inftrees.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\trees.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\trees.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\uncompr.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\uncompr.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\zutil.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\zutil.obj
+D:\Dump\sentry-native\external\crashpad\third_party\zlib\zlib\crc_folding.c;D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.dir\Release\crc_folding.obj

@@ -1,0 +1,10 @@
+﻿  Building Custom Rule D:/Dump/sentry-native/external/crashpad/handler/CMakeLists.txt
+  crash_report_upload_thread.cc
+  crash_report_upload_rate_limit.cc
+  handler_main.cc
+  minidump_to_upload_parameters.cc
+  prune_crash_reports_thread.cc
+  user_stream_data_source.cc
+  crash_report_exception_handler.cc
+  正在生成代码...
+  crashpad_handler_lib.vcxproj -> D:\sentry-native\build\crashpad_build\handler\Release\crashpad_handler_lib.lib

@@ -1,0 +1,8 @@
+# CMake generation dependency list for this directory.
+D:/Dump/sentry-native/external/crashpad/CMakeLists.txt
+D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeASMInformation.cmake
+D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/CMakeASM_MASMInformation.cmake
+D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/GNUInstallDirs.cmake
+D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Internal/CMakeASMLinkerInformation.cmake
+D:/cmake-4.3.2-windows-x86_64/share/cmake-4.3/Modules/Internal/CMakeASM_MASMLinkerInformation.cmake
+D:/sentry-native/build/CMakeFiles/4.3.2/CMakeASM_MASMCompiler.cmake

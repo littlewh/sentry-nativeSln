@@ -1,0 +1,259 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ResolveNugetPackages>false</ResolveNugetPackages>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{550BD60B-4C08-3389-8914-5179EF60D2AA}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Dump\sentry-native\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/Dump/sentry-native/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Dump\sentry-native\cmake\utils.cmake;D:\Dump\sentry-native\sentry-config.cmake.in;D:\Dump\sentry-native\sentry.rc.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeRCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFile.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckLibraryExists.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckTypeSize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageMessage.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindThreads.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeSystem.cmake;D:\sentry-native\build\sentry.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\sentry-native\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/Dump/sentry-native/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Dump\sentry-native\cmake\utils.cmake;D:\Dump\sentry-native\sentry-config.cmake.in;D:\Dump\sentry-native\sentry.rc.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeRCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFile.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckLibraryExists.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckTypeSize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageMessage.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindThreads.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeSystem.cmake;D:\sentry-native\build\sentry.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\sentry-native\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/Dump/sentry-native/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Dump\sentry-native\cmake\utils.cmake;D:\Dump\sentry-native\sentry-config.cmake.in;D:\Dump\sentry-native\sentry.rc.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeRCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFile.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckLibraryExists.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckTypeSize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageMessage.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindThreads.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeSystem.cmake;D:\sentry-native\build\sentry.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\sentry-native\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/Dump/sentry-native/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\cmake-4.3.2-windows-x86_64\bin\cmake.exe -SD:/Dump/sentry-native -BD:/sentry-native/build --check-stamp-file D:/sentry-native/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Dump\sentry-native\cmake\utils.cmake;D:\Dump\sentry-native\sentry-config.cmake.in;D:\Dump\sentry-native\sentry.rc.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCXXInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeGenericSystem.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakePackageConfigHelpers.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeRCInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFile.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckIncludeFileCXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckLibraryExists.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\CheckTypeSize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Compiler\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindPackageMessage.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\FindThreads.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\GNUInstallDirs.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Linker\MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\Windows.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake;D:\cmake-4.3.2-windows-x86_64\share\cmake-4.3\Modules\WriteBasicConfigVersionFile.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\sentry-native\build\CMakeFiles\4.3.2\CMakeSystem.cmake;D:\sentry-native\build\sentry.rc.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\sentry-native\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\sentry-native\build\ZERO_CHECK.vcxproj">
+      <Project>{09C783CC-179B-3351-AF07-4D9B5AEA964F}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\client\crashpad_client.vcxproj">
+      <Project>{F7634B0E-3F1A-3841-B0B4-98655A7E97AA}</Project>
+      <Name>crashpad_client</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\compat\crashpad_compat.vcxproj">
+      <Project>{E233D9DB-9A04-34C3-9DEA-C2767EDDE665}</Project>
+      <Name>crashpad_compat</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\third_party\getopt\crashpad_getopt.vcxproj">
+      <Project>{F0AEB7E9-040B-3868-A9F6-B8BAF0822A3D}</Project>
+      <Name>crashpad_getopt</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\handler\crashpad_handler.vcxproj">
+      <Project>{933BA6C3-F6BB-3B29-9A8C-3748FD1436E5}</Project>
+      <Name>crashpad_handler</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\handler\crashpad_handler_lib.vcxproj">
+      <Project>{E8445D80-594B-3A35-8B76-75A378AC73E9}</Project>
+      <Name>crashpad_handler_lib</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\minidump\crashpad_minidump.vcxproj">
+      <Project>{3EB1C252-A523-3F24-BDC9-DA755A23DA2A}</Project>
+      <Name>crashpad_minidump</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\third_party\mpack\crashpad_mpack.vcxproj">
+      <Project>{B221666C-2981-34F2-B154-604CC3344B83}</Project>
+      <Name>crashpad_mpack</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\snapshot\crashpad_snapshot.vcxproj">
+      <Project>{04E4CE8D-BF89-3E4B-B001-5BA8641D943F}</Project>
+      <Name>crashpad_snapshot</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\tools\crashpad_tools.vcxproj">
+      <Project>{F32EE39A-E3D0-30DA-BB90-CB0C2AB0D546}</Project>
+      <Name>crashpad_tools</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\util\crashpad_util.vcxproj">
+      <Project>{0D919477-B7ED-3ACB-A9EA-5F9D9D31C05E}</Project>
+      <Name>crashpad_util</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\handler\crashpad_wer.vcxproj">
+      <Project>{7BA9D730-6B33-3715-AF69-BEDECFFB2950}</Project>
+      <Name>crashpad_wer</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\third_party\zlib\crashpad_zlib.vcxproj">
+      <Project>{B8DCDDA6-0E6C-3CAD-BBBB-A200C5A73CA2}</Project>
+      <Name>crashpad_zlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\crashpad_build\third_party\mini_chromium\mini_chromium.vcxproj">
+      <Project>{254AEBCD-734E-368A-B50B-9285260BDDB3}</Project>
+      <Name>mini_chromium</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\sentry.vcxproj">
+      <Project>{D5FAC62B-2E71-33D8-AB2F-C33C63239C8D}</Project>
+      <Name>sentry</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\tests\fixtures\crash_reporter\sentry_crash_reporter.vcxproj">
+      <Project>{76C15D4C-1CB6-35EC-906A-2EC178184798}</Project>
+      <Name>sentry_crash_reporter</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\sentry_example.vcxproj">
+      <Project>{025C7BE2-3F45-3179-AAA7-435E3A5E1E7A}</Project>
+      <Name>sentry_example</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\tests\unit\sentry_fuzz_json.vcxproj">
+      <Project>{06095FF0-F4E1-3F14-953E-E34A84C23D32}</Project>
+      <Name>sentry_fuzz_json</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\tests\fixtures\screenshot\sentry_screenshot.vcxproj">
+      <Project>{CCD26321-9285-3C87-87A8-EA546F5A6BD4}</Project>
+      <Name>sentry_screenshot</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\sentry-native\build\tests\unit\sentry_test_unit.vcxproj">
+      <Project>{56E641EF-6892-350F-95DF-CB2C3FD6B7D5}</Project>
+      <Name>sentry_test_unit</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.targets" />
+  </ImportGroup>
+</Project>

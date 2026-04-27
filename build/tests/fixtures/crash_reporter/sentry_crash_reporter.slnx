@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="550bd60b-4c08-3389-8914-5179ef60d2aa" DefaultStartup="true">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="sentry_crash_reporter.vcxproj"/>
+	</Project>
+	<Project Path="INSTALL.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="e679306f-cb1a-334e-a1d8-8499b266cdc9">
+		<BuildDependency Project="ALL_BUILD.vcxproj"/>
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="RUN_TESTS.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="b77deee3-f30b-3baa-9059-10da9997bf80">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="../../../ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="09c783cc-179b-3351-af07-4d9b5aea964f"/>
+	<Project Path="../../../crashpad_build/client/crashpad_client.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f7634b0e-3f1a-3841-b0b4-98655a7e97aa">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/compat/crashpad_compat.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mpack/crashpad_mpack.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/util/crashpad_util.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/zlib/crashpad_zlib.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mini_chromium/mini_chromium.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/compat/crashpad_compat.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="e233d9db-9a04-34c3-9dea-c2767edde665">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/third_party/getopt/crashpad_getopt.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f0aeb7e9-040b-3868-a9f6-b8baf0822a3d">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/handler/crashpad_handler.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="933ba6c3-f6bb-3b29-9a8c-3748fd1436e5">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/client/crashpad_client.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/compat/crashpad_compat.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/getopt/crashpad_getopt.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/handler/crashpad_handler_lib.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/minidump/crashpad_minidump.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mpack/crashpad_mpack.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/snapshot/crashpad_snapshot.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/tools/crashpad_tools.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/util/crashpad_util.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/zlib/crashpad_zlib.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mini_chromium/mini_chromium.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/handler/crashpad_handler_lib.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="e8445d80-594b-3a35-8b76-75a378ac73e9">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/client/crashpad_client.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/compat/crashpad_compat.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/getopt/crashpad_getopt.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/minidump/crashpad_minidump.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mpack/crashpad_mpack.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/snapshot/crashpad_snapshot.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/util/crashpad_util.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/zlib/crashpad_zlib.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mini_chromium/mini_chromium.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/minidump/crashpad_minidump.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="3eb1c252-a523-3f24-bdc9-da755a23da2a">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/client/crashpad_client.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/compat/crashpad_compat.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mpack/crashpad_mpack.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/snapshot/crashpad_snapshot.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/util/crashpad_util.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/zlib/crashpad_zlib.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mini_chromium/mini_chromium.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/third_party/mpack/crashpad_mpack.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="b221666c-2981-34f2-b154-604cc3344b83">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/snapshot/crashpad_snapshot.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="04e4ce8d-bf89-3e4b-b001-5ba8641d943f">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/client/crashpad_client.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/compat/crashpad_compat.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mpack/crashpad_mpack.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/util/crashpad_util.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/zlib/crashpad_zlib.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mini_chromium/mini_chromium.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/tools/crashpad_tools.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f32ee39a-e3d0-30da-bb90-cb0c2ab0d546">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/util/crashpad_util.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0d919477-b7ed-3acb-a9ea-5f9d9d31c05e">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/compat/crashpad_compat.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mpack/crashpad_mpack.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/zlib/crashpad_zlib.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mini_chromium/mini_chromium.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/handler/crashpad_wer.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="7ba9d730-6b33-3715-af69-bedecffb2950">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/compat/crashpad_compat.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/third_party/zlib/crashpad_zlib.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="b8dcdda6-0e6c-3cad-bbbb-a200c5a73ca2">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="../../../crashpad_build/third_party/mini_chromium/mini_chromium.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="254aebcd-734e-368a-b50b-9285260bddb3">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="../../../sentry.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d5fac62b-2e71-33d8-ab2f-c33c63239c8d">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/client/crashpad_client.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/compat/crashpad_compat.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/handler/crashpad_handler.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mpack/crashpad_mpack.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/util/crashpad_util.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/handler/crashpad_wer.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/zlib/crashpad_zlib.vcxproj"/>
+		<BuildDependency Project="../../../crashpad_build/third_party/mini_chromium/mini_chromium.vcxproj"/>
+	</Project>
+	<Project Path="sentry_crash_reporter.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="76c15d4c-1cb6-35ec-906a-2ec178184798">
+		<BuildDependency Project="../../../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../../../sentry.vcxproj"/>
+	</Project>
+</Solution>
